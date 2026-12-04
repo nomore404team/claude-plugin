@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nomore404": {
+      "type": "http",
+      "url": "https://nomore404.com/mcp"
+    }
+  }
+}
