@@ -1,13 +1,13 @@
 {
   "name": "nomore404",
   "displayName": "NoMore404",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Uptime monitoring from Claude: add monitors, see what is down and why, and plan maintenance.",
   "author": {
     "name": "NoMore404",
     "url": "https://nomore404.com"
   },
-  "homepage": "https://nomore404.com/api#for-an-assistant",
+  "homepage": "https://nomore404.com",
   "privacyPolicyUrl": "https://nomore404.com/privacy",
   "license": "MIT",
   "keywords": [
